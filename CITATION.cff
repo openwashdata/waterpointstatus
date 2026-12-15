@@ -9,7 +9,7 @@ type: dataset
 license: CC-BY-4.0
 title: 'waterpointstatus: Water Point Functionality and Service Monitoring, Malawi
   2023'
-version: 1.0.0
+version: 1.0.1
 doi: 10.5281/zenodo.19498016
 abstract: This dataset contains structured field survey responses collected from water
   point inspections and interviews with community members or water point committee
@@ -24,7 +24,7 @@ authors:
   orcid: https://orcid.org/0000-0003-3197-6244
 repository-code: https://github.com/openwashdata/waterpointstatus
 url: https://github.com/openwashdata/waterpointstatus
-date-released: '2026-04-10'
+date-released: '2026-12-15'
 contact:
 - family-names: Mhango
   given-names: Emmanuel

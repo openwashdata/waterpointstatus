@@ -10,7 +10,7 @@
   ],
   "license": "cc-by-4.0",
   "keywords": ["open data", "washdata", "water points", "functionality", "water supply", "service delivery", "Malawi"],
-  "version": "1.0.0",
+  "version": "1.0.1",
   "communities": [
     {
       "identifier": "openwashdata"
