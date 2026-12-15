@@ -1,0 +1,30 @@
+{
+  "title": "Water Point Functionality and Service Monitoring, Malawi 2023",
+  "description": "<p>This dataset contains structured field survey responses collected from water point inspections and interviews with community members or water point committee representatives. Each record represents a single survey event linked to a specific water point, including GPS coordinates and detailed observations on infrastructure condition, functionality, water availability, maintenance practices, and governance arrangements.<\/p><p>Explore the data on a curated website: <a href=\"https://openwashdata.github.io/waterpointstatus/\">https://openwashdata.github.io/waterpointstatus/<\/a><\/p>",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Mhango, Emmanuel",
+      "orcid": "0000-0003-3197-6244"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["open data", "washdata", "water points", "functionality", "water supply", "service delivery", "Malawi"],
+  "version": "1.0.0",
+  "communities": [
+    {
+      "identifier": "openwashdata"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/openwashdata/waterpointstatus",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://openwashdata.github.io/waterpointstatus/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

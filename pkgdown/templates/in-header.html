@@ -35,7 +35,22 @@
   "publisher": {
     "@type": "Organization",
     "name": "openwashdata",
-    "url": "https://openwashdata.org"
+    "url": "https://openwashdata.org",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "Global Health Engineering",
+      "url": "https://ghe.ethz.ch/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "@id": "https://ror.org/03zqk4w67",
+        "name": "Institute of Design, Materials and Fabrication",
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://ror.org/05a28rw58",
+          "name": "ETH Zurich"
+        }
+      }
+    }
   },
   "includedInDataCatalog": {
     "@type": "DataCatalog",
@@ -279,13 +294,13 @@
       "@type": "DataDownload",
       "name": "waterpointstatus.csv",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/waterpointstatus/main/inst/extdata/waterpointstatus.csv"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/waterpointstatus/v1.0.0/inst/extdata/waterpointstatus.csv"
     },
     {
       "@type": "DataDownload",
       "name": "waterpointstatus.xlsx",
       "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-      "contentUrl": "https://raw.githubusercontent.com/openwashdata/waterpointstatus/main/inst/extdata/waterpointstatus.xlsx"
+      "contentUrl": "https://raw.githubusercontent.com/openwashdata/waterpointstatus/v1.0.0/inst/extdata/waterpointstatus.xlsx"
     }
   ]
 }
